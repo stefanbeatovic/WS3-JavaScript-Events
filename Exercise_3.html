@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Named Functions for Events</title>
+</head>
+<body>
+    <h1>Named Function Demo</h1>
+    <p>What is the name(s) of your browser?</p>
+    <button onclick="myFunction()">Try it</button>
+    <p id="demo"></p> <!-- Output area -->
+    <script>
+        function myFunction() {
+            // Get browser info using navigator (BOM)
+            document.write("Name is " + navigator.appName); <!-- Writes to page -->
+            document.write("<br>Code name is " + navigator.appCodeName);
+        }
+    </script>
+</body>
+</html>
+
+<!-- Comments of the HTML -->
+<!-- Basic HTML structure which we see everywhere, in every task, as it is the foundation of everything we do, like mentioned in the previous exercises and is also shown in the upcoming ones as wwell. -->
+<!-- This HTML file demonstrates the use of named JavaScript functions for event handling. -->
+<!-- The button triggers the named function 'myFunction' when clicked. I get the text: Name is Netscape. Code name is Mozilla. -->
+<!-- The function retrieves and displays the browser's name and code name using the navigator object in developer tools found in the browser. --> 

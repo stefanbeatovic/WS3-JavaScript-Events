@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Multiple Listeners</title>
+</head>
+<body>
+    <button id="a">Click for Multiple</button>
+    <script>
+        var element = document.getElementById('a');
+        // This overwrites the previous onclick
+        element.onclick = function() { alert('First!'); };
+        element.onclick = function() { alert('Second!'); }; // Only this one will run
+        
+        // These both work (multiple)
+        element.addEventListener('click', function() { alert('Third!'); });
+        element.addEventListener('click', function() { alert('Fourth!'); });
+    </script>
+</body>
+</html>
+
+<!-- Comments of the HTML -->
+<!-- Basic HTML structure which we see everywhere, in every task, as it is the foundation of everything we do, like mentioned in the previous exercises and is also shown in the last one as well. -->
+<!-- This HTML file demonstrates the difference between setting event handlers directly and using addEventListener. -->
+<!-- The button triggers multiple alerts when clicked, showing that addEventListener allows multiple handlers while direct assignment does not. -->
+<!-- The first alert "First!" is overwritten by "Second!" because they are assigned directly to the onclick property. It also shows "Third" and "Forth" alerts, after clicking OK on "Second". -->

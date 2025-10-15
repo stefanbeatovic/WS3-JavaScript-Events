@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Basic HTML Events Example</title>
+</head>
+<body>
+    <h1>Common Events Demo</h1>
+    <p>Page loaded! (onload event)</p>
+    <input type="text" id="myInput" onchange="alert('Input changed!')"> <!-- onchange example -->
+    <button onclick="alert('Button clicked!')">Click Me</button> <!-- onclick example -->
+    <p onmouseover="this.style.color='red'" onmouseout="this.style.color='black'">Hover over me!</p> <!-- onmouseover/onmouseout -->
+    <script>
+        // onload runs when page loads
+        window.onload = function() { document.body.innerHTML += "<p>JS onload triggered!</p>"; };
+    </script>
+</body>
+</html>
+
+<!-- Comments of the HTML -->
+<!-- Basic HTML structure which we see everywhere, in every task, as it is the foundation of everything we do. -->
+<!-- This HTML file demonstrates basic event handling in HTML. -->
+<!-- The text "Page loaded! (onload event)" appears when the page loads. -->
+<!-- The input box triggers an alert when its content is changed and focus is lost. -->
+<!-- The text "Hover over me!" changes coloe when you bring the mouse pointer on/over it. -->

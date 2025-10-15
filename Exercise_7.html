@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Browser Compatibility</title>
+</head>
+<body>
+    <button id="compatBtn">Compatible Click</button>
+    <script>
+        var btn = document.getElementById('compatBtn');
+        function compatClick() { alert('Compatible!'); }
+        
+        // Check for support
+        if (window.addEventListener) {
+            btn.addEventListener('click', compatClick); // Modern browsers
+        } else if (window.attachEvent) {
+            btn.attachEvent('onclick', compatClick); // Legacy IE (<9)
+        }
+    </script>
+</body>
+</html>
+
+<!-- Comments of the HTML -->
+<!-- Basic HTML structure which we see everywhere, in every task, as it is the foundation of everything we do, like mentioned in the all previous exercises. -->
+<!-- This HTML file demonstrates handling browser compatibility for event listeners. -->
+<!-- The button triggers an alert saying "Compatible!" when clicked. -->
+<!-- The script checks for the presence of addEventListener (modern browsers) or attachEvent (legacy IE) to ensure compatibility across different browsers. -->

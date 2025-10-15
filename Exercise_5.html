@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dynamic Listeners</title>
+</head>
+<body>
+    <h1 id="myH1">Click me!</h1>
+    <button onclick="removeListener()">Remove Listener</button>
+    <script>
+        // Get element reference
+        let element = document.getElementsByTagName('h1')[0];
+        // Define function for listener
+        function sayHello() { alert("Hello World!"); }
+        // Add listener
+        element.addEventListener("click", sayHello);
+        // Function to remove (must use same function reference)
+        function removeListener() {
+            element.removeEventListener("click", sayHello);
+            console.log("Listener removed!");
+        }
+    </script>
+</body>
+</html>
+
+<!-- Comments of the HTML -->
+<!-- Basic HTML structure which we see everywhere, in every task, as it is the foundation of everything we do, like mentioned in the previous exercises and is also shown in the upcoming ones as wwell. -->
+<!-- This HTML file demonstrates adding and removing event listeners dynamically using JavaScript. -->
+<!-- The h1 element triggers an alert saying "Hello World!" when clicked. -->
+<!-- The button removes the click event listener from the h1 element when clicked, preventing further alerts. A message "Listener removed!" is logged to the console of the web developer tool. -->
